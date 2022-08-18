@@ -18,7 +18,7 @@ Let's use `Wappalyzer` to discover what languages and frameworks the webpage and
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![image](https://user-images.githubusercontent.com/103709866/183296272-d92f1b56-6836-44f3-9758-8589ce1a0460.png)<br>
 &emsp;&emsp;&emsp;a. The most notable directory found during our `gobuster` enumerations is the **/uploads** directory, which returns a 403 Forbidden error.<br>
 3. Lets use `Burp Suite` to spider the web app and find any other pages<br>
-&emsp;&emsp;&emsp;a. If using FoxyProxy with Firefox (which I personally prefer), ensure you turn your browser proxy on<br>
+&emsp;&emsp;&emsp;a. In Firefox's FoxyProxy plugin, ensure you turn your browser proxy on<br>
 &emsp;&emsp;&emsp;b. Start a new Burp Suite project with default settings. From here, we'll filter out any redundant traffic <br>
 &emsp;&emsp;&emsp;c. Go to `Target` > `Scope` > `Include in scope` and `Add` the target IP address. In the pop-up menu, select **Yes** to prevent Burp Suite from logging out-of-scope items <br>
 &emsp;&emsp;&emsp;d. Last, navigate to `Proxy` > `Options` > `Intercept Client Request` and check the box next to `And URL is in target scope`<br>
